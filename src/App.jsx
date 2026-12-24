@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 
-const BRAND = "Saqlain LIMSA AQSA";
+const BRAND = "Zubair LIMSA AQSA";
 
 // Change names, prices, notes and colors here
 const PERFUMES = [
-  { name: "Natural Oud Saqlain Perfumes", line: "Deep, smoky and royal.", price: "PKR 8,500",
+  { name: "Natural Oud Zubair Perfumes", line: "Deep, smoky and royal.", price: "PKR 8,500",
     notes: ["Saffron", "Agarwood", "Leather"], bg: "#1f120c", glow: "#c8862f", liquid: "#7a3d12", radius: "18px" },
   { name: "Aqsa Rose", line: "Fresh petals after evening rain.", price: "PKR 7,200",
     notes: ["Pink pepper", "Taif rose", "White musk"], bg: "#3b0a22", glow: "#f08aaa", liquid: "#c23b68", radius: "90px 90px 28px 28px" },
